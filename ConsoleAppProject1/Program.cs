@@ -11,4 +11,3 @@ s = s + 1;
 
 Console.WriteLine($"{s} -> {(char)s}"); // b 
 Console.WriteLine("Hello");
-Console.WriteLine("fasfsdxffsdf");
