@@ -10,3 +10,4 @@ s = s + 1;
 // ASCII -
 
 Console.WriteLine($"{s} -> {(char)s}"); // b 
+Console.WriteLine("Hello");
